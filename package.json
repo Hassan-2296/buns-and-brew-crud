@@ -1,0 +1,15 @@
+{
+  "name": "buns-and-brew-crud",
+  "version": "1.0.0",
+  "description": "Menu admin app for Buns & Brew: frontend, REST API and SQLite database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
